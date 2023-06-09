@@ -95,7 +95,8 @@ void print_benchmark_time(std::chrono::_V2::system_clock::time_point start,
     auto duration = end - start;
     auto ns = std::chrono::duration_cast<std::chrono::nanoseconds>(duration);
     float ns_fractional = static_cast<double>(ns.count()) / test_units;
-    std::cout << "Average duration per unit: " << ns_fractional << "ns" << " for " << data_string << std::endl;
+    std::cout << "Average duration per unit: " << ns_fractional << "ns" << " for "
+        << data_string << std::endl;
 }
 
 int main() {
